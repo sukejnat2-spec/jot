@@ -1,0 +1,31 @@
+<a href="htps://google.com">Перейти в Google</a>
+<img src="photo.jpg" alt="Мое фото">
+
+<ul>
+    <li>Хлеб</li>
+    <li>Молоко</li>
+    <li>Яйца</li>
+
+</ul>
+
+<ol>
+    <li>Открыть файл<li>
+    <li>Написать код<li>
+    <li>Сохранить<li>
+</ol>
+
+<from method="post" action="/add">
+    <input type="text" name="note" placeholder="Введите заметку">
+    <button>Отправить</button>
+</from>
+
+<label>Текст заметки:</label>
+<input type="text" name="note">
+
+<div style="display: flex;">
+    <p>Первый</p>
+    <p>Первый</p>
+    <p>Первый</p>
+
+</ div>
+

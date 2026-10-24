@@ -1,0 +1,14 @@
+<library>
+    <book year="1967">
+        <title>Мастер и маргарита</title>
+        <author>Булгакова</author>
+    </book>
+    <book year="1990">
+        <title>Преступление и наказание</title>
+        <author>Достовский</author>
+    </book>
+    <book year="1949">
+        <title>1984</title>
+        <author>Оуэлл</author>
+    </book>
+</library>

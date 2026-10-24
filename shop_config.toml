@@ -1,0 +1,12 @@
+[shop]
+name = 'Моймагазин'
+currency = 'RUB'
+tax_rate = 0.20
+
+[delivery]
+free_delivery_threshold = 3000
+default_delivery_days = 3
+
+[settings]
+maintenance_mode = false
+max_items_par_order = 50
